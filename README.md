@@ -33,6 +33,7 @@
 
 ### 📫 Connect with Me
 
+- **Linkedin:** https://www.linkedin.com/in/ahmed-alnaghi/
 - **Email:** [naghi@live.com](mailto:naghi@live.com)  
 - **Location:** Bahrain (Open to Hybrid / Remote across GCC)  
 - Reach out for **Cloud Security, DevSecOps, or AIOps/LLMOps Architecture** discussions.
