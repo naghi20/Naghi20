@@ -1,4 +1,3 @@
-<!-- Header / Banner -->
 <h1 align="center">Hi, I'm Ahmed Al Naghi 👋</h1>
 
 <p align="center">
@@ -13,8 +12,10 @@
 - 🛡️ **Enterprise IT & Cybersecurity Leader (~20 Years):** Deep production background in **Microsoft Defender Suite** (Endpoint, Identity, Office 365), Cloud SIEM orchestration via **Microsoft Sentinel**, Identity & Access Management (**IAM/MFA**), Compliance governance (**DLP, MIP, eDiscovery**), and enterprise security operations in Bahrain.
 - ☁️ **Cloud Security, DevSecOps & LLMOps Architecture:** Designing event-driven **AWS Serverless** pipelines, **Terraform** Infrastructure-as-Code, **Kubernetes** workloads, and governed **Amazon Bedrock** AI workflows with human-in-the-loop controls and least-privilege IAM boundaries.
 - 🏗️ **Featured Production Architectures:**
-  - **[AIOP-JIRA](https://github.com):** Event-driven AWS AIOps incident-response platform ingesting Grafana alerts via authenticated API Gateway + SQS FIFO/DLQ, managing Jira incident lifecycles, and retrieving operational runbooks via OpenSearch Serverless RAG & Bedrock.
-  - **[aqari-ai](https://github.com):** Governed AWS serverless LLMOps assistant for real-estate workflows featuring Pydantic PII filtering, automated grounding/forbidden-claim guardrails, and Step Functions human approval.
+  - **[cloud-secops-governance-hub](https://github.com/naghi20/cloud-secops-governance-hub):** End-to-end AWS Cloud Security & DevSecOps governance platform with automated CI/CD security gates, hardened KMS/S3 baselines, SOAR auto-containment, and GRC compliance mapping.
+  - **[AIOP-JIRA](https://github.com/naghi20/AIOP-JIRA):** Event-driven AWS AIOps incident-response platform managing Jira workflows and operational runbooks via OpenSearch Serverless RAG & Bedrock.
+  - **[aqari-ai](https://github.com/naghi20/aqari-ai):** Governed AWS serverless LLMOps assistant with PII filtering, grounding guardrails, and Step Functions human approval.
+
 - 🏅 **Verified Credentials:** CompTIA **CySA+** • CompTIA **Security+** • **GIAC GFACT** • Cisco CyberOps / Ethical Hacking Labs
 - 🤝 **Open to Collaborations:** Available for **Cloud Security, DevSecOps, and Enterprise Security Architecture** roles and consulting engagements across Bahrain and the GCC.
 
