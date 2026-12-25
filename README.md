@@ -17,12 +17,12 @@
 
 ### 🕰️ Experience Timeline
 
-- **2005 — Zayani**
-- **2006 — Kanoo**
-- **2010 — Almoayed:** McAfee / SOC; best bahrain (properties) startup
+- **2005 — Al Zayani systems**
+- **2006 — E.K.Kanoo**
+- **2010 — Almoayed Group:** McAfee / SOC ; best bahrain properties founder 
 - **2012 — Al Naghi Group**
 - **2019 — Principal Consultant**
-- **2020 — Foodera** startup, sold
+- **2020 — Foodera** founder, sold
 
 ---
 
