@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ahmed Al Naghi 👋</h1>
+<h1 align="center"> Ahmed Al Naghi </h1>
 
 <p align="center">
   <b>Enterprise Security • Infrastructure • Cloud DevSecOps • AI/LLMOps • Founder/Product – Bahrain/GCC</b><br>
