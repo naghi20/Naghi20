@@ -19,10 +19,10 @@
 
 - **2005 — Zayani**
 - **2006 — Kanoo**
-- **2010 — Almoayed:** McAfee / SOC; best bahrain
+- **2010 — Almoayed:** McAfee / SOC; best bahrain (properties) startup
 - **2012 — Al Naghi Group**
 - **2019 — Principal Consultant**
-- **2020 — Foodera** (founder)
+- **2020 — Foodera** startup, sold
 
 ---
 
