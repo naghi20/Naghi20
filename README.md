@@ -35,6 +35,7 @@
   - **[AIOP-JIRA](https://github.com/naghi20/AIOP-JIRA):** Event-driven AWS AIOps incident-response platform managing Jira workflows and operational runbooks via OpenSearch Serverless RAG & Bedrock.
   - **[aqari-ai](https://github.com/naghi20/aqari-ai):** Governed AWS serverless LLMOps assistant with PII filtering, grounding guardrails, and Step Functions human approval.
   - **[aws-ecs-flask-devsecops](https://github.com/naghi20/aws-ecs-flask-devsecops):** DevSecOps CI/CD platform for a containerized Flask API on ECS Fargate with Terraform, GitHub Actions, ECR, ALB, and RDS PostgreSQL.
+  - **[enterprise-devsecops-jenkins-pipeline](https://github.com/naghi20/enterprise-devsecops-jenkins-pipeline):** Enterprise Jenkins DevSecOps pipeline with automated security gates, container and Kubernetes policy enforcement, Slack notifications, and governed Helm deployments.
 - 🏅 **Verified Credentials:** CompTIA **CySA+** • CompTIA **Security+** • **GIAC GFACT** • Cisco CyberOps / Ethical Hacking Labs
 - 🤝 **Open to Collaborations:** Available for **Enterprise Security, Infrastructure, Cloud DevSecOps, and AI/LLMOps** roles and consulting engagements across Bahrain and the GCC.
 
