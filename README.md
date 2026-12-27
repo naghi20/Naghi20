@@ -11,7 +11,7 @@
 
 - 🛡️ **Enterprise Security:** SOC/SIEM operations, Microsoft Defender Suite & Sentinel, IAM/MFA, DLP/MIP/eDiscovery, GRC compliance mapping — [cloud-secops-governance-hub](https://github.com/naghi20/cloud-secops-governance-hub), [ELK-ec2](https://github.com/naghi20/ELK-ec2)
 - 🏗️ **Infrastructure:** Networking, Linux & Windows enterprise platforms, Kubernetes/Docker — [K8_azure_microservices-](https://github.com/naghi20/K8_azure_microservices-)
-- ☁️ **Cloud DevSecOps:** AWS serverless & ECS Fargate, Terraform IaC, CI/CD security gates — [aws-ecs-flask-devsecops](https://github.com/naghi20/aws-ecs-flask-devsecops)
+- ☁️ **Cloud DevSecOps:** AWS serverless & ECS Fargate, Terraform IaC, CI/CD security gates — [aws-ecs-flask-devsecops](https://github.com/naghi20/aws-ecs-flask-devsecops), [enterprise-devsecops-jenkins-pipeline](https://github.com/naghi20/enterprise-devsecops-jenkins-pipeline) — enterprise Jenkins CI/CD with automated security gates, container and Kubernetes policy enforcement, and governed Helm deployments
 - 🤖 **AI / LLMOps:** Governed Amazon Bedrock workflows, human-in-the-loop controls, least-privilege IAM — [AIOP-JIRA](https://github.com/naghi20/AIOP-JIRA), [aqari-ai](https://github.com/naghi20/aqari-ai)
 - 🚀 **Founder / Product:** Principal Consultant (2019) and Foodera founder (2020) — product and consulting work alongside enterprise engagements.
 
