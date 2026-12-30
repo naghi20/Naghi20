@@ -17,9 +17,9 @@
 
 ### 🕰️ Experience Timeline
 
-- **2005 — Al Zayani systems**
-- **2006 — E.K.Kanoo**
-- **2010 — Almoayed Group:** McAfee / SOC ; best bahrain properties founder 
+- **2005 — Al Zayani Systems**
+- **2006 — E. K. Kanoo**
+- **2010 — Almoayed Group:** McAfee / SOC; Best Bahrain Properties founder 
 - **2012 — Al Naghi Group**
 - **2019 — Principal Consultant**
 - **2020 — Foodera** founder, sold
@@ -36,7 +36,7 @@
   - **[aqari-ai](https://github.com/naghi20/aqari-ai):** Governed AWS serverless LLMOps assistant with PII filtering, grounding guardrails, and Step Functions human approval.
   - **[aws-ecs-flask-devsecops](https://github.com/naghi20/aws-ecs-flask-devsecops):** DevSecOps CI/CD platform for a containerized Flask API on ECS Fargate with Terraform, GitHub Actions, ECR, ALB, and RDS PostgreSQL.
   - **[enterprise-devsecops-jenkins-pipeline](https://github.com/naghi20/enterprise-devsecops-jenkins-pipeline):** Enterprise Jenkins DevSecOps pipeline with automated security gates, container and Kubernetes policy enforcement, Slack notifications, and governed Helm deployments.
-- 🏅 **Certifications:** CompTIA CySA+ • CompTIA Security+ • CompTIA CSAP • GIAC GFACT
+- 🏅 **Certifications:** CompTIA CySA+ • CompTIA Security+ • CompTIA CSAP • GIAC GFACT • [Credly](https://www.credly.com/users/ahmed-al-naghi)
 - 📚 **Training:** Cisco Ethical Hacker • KodeKloud Kubernetes/DevSecOps • AWS DevOps / Cloud Practitioner Essentials
 - 🤝 **Open to Collaborations:** Available for **Enterprise Security, Infrastructure, Cloud DevSecOps, and AI/LLMOps** roles and consulting engagements across Bahrain and the GCC.
 
@@ -48,6 +48,7 @@
 | :--- | :--- |
 | **🔒 Cybersecurity, SIEM & Governance** | `Microsoft Defender` `Microsoft Sentinel` `IAM & Zero Trust` `DLP / MIP / eDiscovery` `DevSecOps Guardrails` `McAfee Enterprise` `SOC` `GRC` |
 | **🖥️ Infrastructure & Networking** | `Linux / Ubuntu` `Windows` `Networking` `Kubernetes` `Docker` |
+| **Kubernetes Security** | RBAC, Network Policies, Admission Policy, Kyverno/OPA, Falco, Trivy, Cosign |
 | **☁️ Cloud, IaC & LLMOps / AIOps** | `AWS (Lambda, Step Functions, Bedrock, SQS, S3, DynamoDB)` `OpenSearch Serverless` `Microsoft Azure` `Google Cloud` `Terraform` `Ansible` |
 | **🐳 Containers, GitOps & Observability** | `Kubernetes` `Docker` `GitHub Actions` `Argo CD` `Jenkins` `AWS CodePipeline` `Prometheus` `Grafana` `Nginx` |
 | **💻 Languages, Scripting & Platforms** | `Python 3.12` `Bash` `Go` `JavaScript` `Java` `Linux / Ubuntu` `Git` `Jira` |
@@ -56,7 +57,7 @@
 
 ### 📫 Connect with Me
 
-- **Linkedin:** https://www.linkedin.com/in/ahmed-alnaghi/
+- **LinkedIn:** https://www.linkedin.com/in/ahmed-alnaghi/
 - **Email:** [naghi@live.com](mailto:naghi@live.com)
 - **Location:** Bahrain (Open to Hybrid / Remote across GCC)
 - Reach out for **Enterprise Security, Infrastructure, Cloud DevSecOps, or AI/LLMOps** discussions.
