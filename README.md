@@ -1,7 +1,7 @@
 <h1 align="center"> Ahmed Al Naghi </h1>
 
 <p align="center">
-  <b>Enterprise Security • Infrastructure • Cloud DevSecOps • AI/LLMOps • Founder/Product – Bahrain/GCC</b><br>
+  <b>Senior Security Engineer | Cloud Security • Kubernetes Security • DevSecOps</b><br>
   20+ Years in Enterprise IT & Security Operations • Governed AWS Serverless, Kubernetes & AIOps Platforms
 </p>
 
@@ -36,7 +36,8 @@
   - **[aqari-ai](https://github.com/naghi20/aqari-ai):** Governed AWS serverless LLMOps assistant with PII filtering, grounding guardrails, and Step Functions human approval.
   - **[aws-ecs-flask-devsecops](https://github.com/naghi20/aws-ecs-flask-devsecops):** DevSecOps CI/CD platform for a containerized Flask API on ECS Fargate with Terraform, GitHub Actions, ECR, ALB, and RDS PostgreSQL.
   - **[enterprise-devsecops-jenkins-pipeline](https://github.com/naghi20/enterprise-devsecops-jenkins-pipeline):** Enterprise Jenkins DevSecOps pipeline with automated security gates, container and Kubernetes policy enforcement, Slack notifications, and governed Helm deployments.
-- 🏅 **Verified Credentials:** CompTIA **CySA+** • CompTIA **Security+** • **GIAC GFACT** • Cisco CyberOps / Ethical Hacking Labs
+- 🏅 **Certifications:** CompTIA CySA+ • CompTIA Security+ • CompTIA CSAP • GIAC GFACT
+- 📚 **Training:** Cisco Ethical Hacker • KodeKloud Kubernetes/DevSecOps • AWS DevOps / Cloud Practitioner Essentials
 - 🤝 **Open to Collaborations:** Available for **Enterprise Security, Infrastructure, Cloud DevSecOps, and AI/LLMOps** roles and consulting engagements across Bahrain and the GCC.
 
 ---
